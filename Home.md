@@ -2,18 +2,28 @@
 
 ##Installing Locally
 ###Cloning or Pulling a branch
+If you have not cloned the repository:  
 ```
 git clone https://github.com/Sethalopod/cs373-idb.git
 ```
-or
+If you have cloned the repository, you need to make sure you have the most updated copy by:
 ```
 git pull origin branchname
 ```
 ###Start Contributing to the Branch
+First, go into the project folder.
 ```Bash
 cd path/to/cs373-idb
+```
+Setup your virtual environment if you haven't already. To install:
+```Bash
 virtualenv -p python3 venv
+```
+Activate the virtual environment with:
+```Bash
 source ./venv/bin/activate
+```
+```Bash
 python3 -m pip install -r requirements.txt
 python3 app/app.py
 ...
