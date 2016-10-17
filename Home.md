@@ -23,6 +23,8 @@ Otherwise, activate the virtual environment with:
 ```Bash
 source ./venv/bin/activate
 ```
+Make sure you are in the virtual environment by checking if you have `(venv)` in front of your terminal line.
+
 Install the required modules and start the flask server.
 ```Bash
 python3 -m pip install -r requirements.txt
