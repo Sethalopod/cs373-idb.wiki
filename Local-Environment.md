@@ -1,4 +1,4 @@
-##Setting up your Local environment
+##Setting up Locally
 ###Cloning or Pulling a branch
 If you have not cloned the repository:  
 ```
