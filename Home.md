@@ -15,17 +15,20 @@ First, go into the project folder.
 ```Bash
 cd path/to/cs373-idb
 ```
-Setup your virtual environment if you haven't already. To install:
+Then setup your virtual environment if you haven't already. To install:
 ```Bash
 virtualenv -p python3 venv
 ```
-Activate the virtual environment with:
+Otherwise, activate the virtual environment with:
 ```Bash
 source ./venv/bin/activate
 ```
+Install the required modules and start the flask server.
 ```Bash
 python3 -m pip install -r requirements.txt
 python3 app/app.py
-...
+```
+After you add new files and commit your changes, don't forget to deactivate the virtual environment.
+```
 deactivate
 ```
