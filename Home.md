@@ -25,12 +25,16 @@ source ./venv/bin/activate
 ```
 Make sure you are in the virtual environment by checking if you have `(venv)` in front of your terminal line.
 
-Install the required modules and start the flask server.
+Install the required modules by:
 ```Bash
 python3 -m pip install -r requirements.txt
+```
+Start the flask server with:
+```Bash
 python3 app/app.py
 ```
 After you add new files and commit your changes, don't forget to deactivate the virtual environment.
 ```
 deactivate
 ```
+##Deploying to Production
