@@ -9,13 +9,13 @@ or
 ```
 git pull origin branchname
 ```
-###Setting up your Environment
+###Start Contributing to the Branch
 ```Bash
 cd path/to/cs373-idb
 virtualenv -p python3 venv
 source ./venv/bin/activate
 python3 -m pip install -r requirements.txt
 python3 app/app.py
-
+...
 deactivate
 ```
