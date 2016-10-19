@@ -3,7 +3,7 @@
 Our API is designed to be quick to setup and easy to use and give you access to all the resources on our website. This makes it easy to programmatically find recipes, cuisines, and ingredients. Our API was documented using Apiary and will be implemented in the future.
 
 ## Examples
-### To query all cuisines offered by boilerpl8 use:
+### To query all cuisines offered by Boilerpl8 use:
 
 GET http://api.boilerpl8.me/cuisines
 
