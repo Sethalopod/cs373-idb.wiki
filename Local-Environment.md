@@ -8,7 +8,7 @@ If you have cloned the repository, you need to make sure you have the most updat
 ```
 git pull origin branchname
 ```
-###Start Contributing to the Branch
+###Contributing to the Branch
 First, go into the project folder.
 ```Bash
 cd path/to/cs373-idb
