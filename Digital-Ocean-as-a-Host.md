@@ -1,2 +1,6 @@
-##Obtaining FREE credits
+##Obtaining credits
 ###
+
+##Creating your droplet
+
+
