@@ -1,6 +1,6 @@
-##Obtaining credits
-###
-
-##Creating your droplet
+## 
+###Obtaining credits
+If 
+###Spinning your droplet
 
 
