@@ -1,2 +1,2 @@
-##Digital Ocean
+##Obtaining FREE credits
 ###
