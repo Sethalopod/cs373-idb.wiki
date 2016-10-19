@@ -7,7 +7,7 @@ To query all cuisines offered by boilerpl8 use:
 
 GET http://api.boilerpl8.me/cuisines
 
-Sample response:
+Sample response:  
 200  
 HEADERS  
 Content-Type:application/json  
@@ -34,3 +34,24 @@ BODY
     }
 ]
 ```
+
+To get specific information about a single cuisine use:
+
+GET http://api.boilerpl8.me/cuisine/cuisine_id
+
+Sample response:  
+200  
+HEADERS  
+Content-Type:application/json  
+BODY  
+'''
+[
+    {
+        "title": "American",
+        "numberOfRecipes": 1,
+        "averageNumberOfIngredientsPerRecipe": 3,
+        "continent": "North America",
+        "averageCalories": 300
+    }
+]
+'''
