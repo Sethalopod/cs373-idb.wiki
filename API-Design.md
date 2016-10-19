@@ -55,3 +55,47 @@ BODY
     }
 ]
 ```
+
+
+To get all the information about a specific recipe use:
+
+GET http://api.boilerpl8.me/recipes/recipe_id  
+
+
+Response
+200   
+HEADERS   
+Content-Type:application/json  
+BODY  
+```
+[
+    {
+        "title": "GrilledCheese",
+        "readyInMinutes": 10,
+        "servings": 2,
+        "calories": 300,
+        "steps": "Heat pan on medium heat. Put cheese between two slices of bread. Cook both sides of the sandwich."
+    }
+]        
+```
+
+To get information about a specific ingredient:  
+
+GET http://api.boilerpl8.me/ingredient/ingredient_id
+
+Response
+200
+HEADERS
+Content-Type:application/json
+BODY
+```
+[
+    {
+        "title": "Bread",
+        "serving_size": "2 slices",
+        "total_weight": "1 lb",
+        "brand": "Nature's Own",
+        "category": "bread"
+    }
+] 
+```
