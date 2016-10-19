@@ -44,7 +44,7 @@ Sample response:
 HEADERS  
 Content-Type:application/json  
 BODY  
-'''
+```
 [
     {
         "title": "American",
@@ -54,4 +54,4 @@ BODY
         "averageCalories": 300
     }
 ]
-'''
+```
