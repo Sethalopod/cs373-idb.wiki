@@ -12,7 +12,8 @@ Sample response:
 HEADERS  
 Content-Type:application/json  
 BODY  
-`[
+```
+[
     {
         "numCuisines": 4,
         "cuisines": [
@@ -31,4 +32,5 @@ BODY
             }
         ]
     }
-]`
+]
+```
