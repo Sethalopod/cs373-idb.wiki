@@ -1,5 +1,5 @@
 ##Setting up Locally
-###Cloning or Pulling a branch
+###Cloning or Pulling a Branch
 If you have not cloned the repository:  
 ```
 git clone https://github.com/Sethalopod/cs373-idb.git
