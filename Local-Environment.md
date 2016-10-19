@@ -31,6 +31,10 @@ Start the flask server with:
 ```Bash
 python3 app/app.py
 ```
+If at any point you need to use a new module, make sure to update requirement.txt by:
+```Bash
+python3 -m pip freeze > requirments.txt
+```
 After you add new files and commit your changes, don't forget to deactivate the virtual environment.
 ```
 deactivate
