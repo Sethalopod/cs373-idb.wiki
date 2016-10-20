@@ -8,7 +8,7 @@ Angular
 Flask  
 Digital Ocean
 
-**Anthony Gallop**, *Music Finantic*  
+**Anthony Gallop**, *Music Fanatic*  
 Front-end
 
 **Jessica Lindee**, *Late Night Snapper*  
@@ -21,5 +21,5 @@ API
 
 **Zachary Gilkerson**, *Five Star Generalist*  
 Full-stack  
-Dubugger
+Debugger
  
