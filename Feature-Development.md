@@ -78,9 +78,9 @@ Yay, we created a feature! But it's not in production yet. To do that we need to
 git checkout master
 git pull origin master
 ```
-
+Now we got that sorted, we can merge our branch with master and pushing the merge back up to master by:
 ```Bash
 git merge dev
 git push origin master
 ```
-There you go! You have successfully developed a feature in your web applcation! :ghost:
+There you go! You have successfully developed a feature in your web application! :ghost:
