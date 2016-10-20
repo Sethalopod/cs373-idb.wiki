@@ -1,9 +1,9 @@
-###Cloning a Repository 
+###Cloning a Repository
 To begin, we need to clone the repository (either you have already or just freshly created):
 ```Bash
 git clone https://github.com/username/project.git
 ```
-This will create a folder with the same name as your project at your current working directory 
+This will create a folder with the same name as your project at your current working directory. 
 Then we need to go into the project folder.
 ```Bash
 cd path/to/project
