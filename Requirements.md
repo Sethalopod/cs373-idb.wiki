@@ -1,0 +1,12 @@
+##Listing the Essentials
+- Three pillars, each with five attributes
+- Plentiful and rich data source with a RESTful API
+- Document our RESTful API using [Apiary]()
+- A set of models using SQLAlchemy
+- Static HTML pages, three items of each pillar
+- Web Application served by Digital Ocean using Flask
+- Bootstrapped UI
+- Mobile compatibility 
+- Splash or landing page 
+- Navigation bar
+- An UML class diagram of the models using yUML.
