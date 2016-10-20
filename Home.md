@@ -4,7 +4,9 @@
 ## Team Spook
 
 **Alan Ma**, 
-Angular, Flask, and Digital Ocean
+Angular  
+Flask  
+Digital Ocean
 
 **Anthony Gallop**,
 Front-end
@@ -13,8 +15,11 @@ Front-end
 Front-end
 
 **Seth Milligan**, Professional Spooker  
-Database, Data Scraping, and API
+Database Systems
+Data Scraping  
+API
 
 **Zachary Gilkerson**, Five Star Gerneralist  
-Full-stack, and Dubugger
+Full-stack  
+Dubugger
  
