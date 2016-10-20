@@ -1,6 +1,6 @@
 ##Defining the User Case
 
-Let’s walk through some user interactions with our website to get a better feel for what Boilerpl8 has to offer - 
+Let’s walk through some user interactions with our website to get a better feel for what Boilerpl8 has to offer: 
 
 Anna is going to host a dinner party. Her new in-laws will be in attendance, so she wants the dinner to go off without a hitch. She has no idea what to make, so she visits our website for some guidance. First Anna looks at the cuisines page to figure out what cuisines offer the most variety/most recipes on our site. Going from there she views the recipes of that cuisine and tries to find one that will serve the largest amount of people but that will also take the fewest amount of steps because she can’t spend all day cooking. After all, there’s cleaning to do too. She picks a recipe that fits her needs then has the sudden realization that this recipe won’t work because Aunt Sue is making everyone go on a diet! Anna goes back and looks at the recipes some more to find one that is lower in calories. Now she’s ready to move forward. After viewing the recipe she realizes that she’s unfamiliar with one of the ingredients, so she finds the page on that ingredient to learn more about it, making sure to get a good look at a picture of it so she can easily find it in the store. Armed with the recipe and knowledge of the ingredients needed, Anna is ready to throw the best dinner party ever!
 
