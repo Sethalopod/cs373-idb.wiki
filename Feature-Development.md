@@ -73,4 +73,14 @@ Now you know what you have changed, push them to the branch by:
 git push origin branchName
 ```
 ###Merging with master
+Yay, we created a feature! But it's not in production yet. To do that we need to merge with master but before that we need to make sure master is up to date by:
+```Bash
+git checkout master
+git pull origin master
+```
+
+```Bash
+git merge dev
+git push origin master
+```
 There you go! You have successfully developed a feature in your web applcation! :ghost:
