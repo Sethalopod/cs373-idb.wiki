@@ -64,4 +64,4 @@ Now you know what you have changed, push them to the branch by:
 ```Bash
 git push origin branchName
 ```
-There you go! You have successfully developed a feature in your web applcation! ;D 
+There you go! You have successfully developed a feature in your web applcation! :ghost:
