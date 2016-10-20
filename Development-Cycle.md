@@ -5,7 +5,7 @@ git clone https://github.com/Sethalopod/cs373-idb.git
 ```
 If you have cloned the repository, you need to make sure you have the most updated branch by:
 ```
-git pull origin branchname
+git pull origin branchName
 ```
 ###Contributing to the Branch
 First, go into the project folder.
@@ -34,8 +34,21 @@ If at any point you need to use a new module, make sure to update requirement.tx
 ```Bash
 python3 -m pip freeze > requirments.txt
 ```
-After you add new files and commit your changes, don't forget to deactivate the virtual environment.
+At any point, if you introduce any new files, you need to notify `git` with:
+```Bash
+git add yourFileName
+```
+or if there are a bunch of files, then you can try:
+```Bash
+git add .
+```
+when you feel like you made a sizable change, make sure you commit by:
+```Bash
+git commit -am "Your commit message here"
+```
+Don't forget to deactivate the virtual environment.
 ```
 deactivate
 ```
 ###Pushing to the Branch
+After you have made your change 
