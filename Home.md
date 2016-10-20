@@ -15,7 +15,7 @@ Front-end
 Front-end
 
 **Seth Milligan**, Professional Spooker  
-Database Systems
+Database Systems  
 Data Scraping  
 API
 
