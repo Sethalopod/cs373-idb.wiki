@@ -8,7 +8,9 @@ There are many services today that offer cloud hosting. Popular choices include:
 - [Rackspace](https://www.rackspace.com/)
 
 Since you are a student ( ¯\\\_(ツ)_/¯ ), you should have access to the [Github Education Pack](https://education.github.com/pack). If you don't, requested for one already!
-Within the list of awesome perks, the pack includes **Digital Ocean** credits , **AWS** credits, as well as **Azure** credits. For this project, we will go with 💧 Digital Ocean 💧 !
+Within the list of awesome perks, the pack includes **Digital Ocean** credits , **AWS** credits, as well as **Azure** credits. 
+
+For this project, we will go with 💧 Digital Ocean 💧 !
 ###Obtaining credits
 To claim $50 worth of Digital Ocean credits in the [Github Education Pack](https://education.github.com/pack), simply click `Get Your Pack` and follow the unique link under Digital Ocean for your own offer code.
 ###Spinning your droplet
