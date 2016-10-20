@@ -2,6 +2,9 @@
 ## Front-End
 ### AngularJS
 
+### Bootstrap.js
+We used bootstrap for most of the layout of our website. Bootstrap is an [HTML, CSS and JavaScrip framework](http://getbootstrap.com/)
+
 ## Back-End  
 ### Apiary  
 We used Apiary to plan our API and document our planned API. It's an [online](https://apiary.io/) tool primarily used to help plan and mock your API. It also has a great documentation tool that will build a page documenting your endpoints and give examples. Currently, it documents our ideal API, because the API will be implemented at a later stage. Apiary was easy to get up and running with because they include examples of how to document a GET request so it was basically just following their example with our specific data. 
