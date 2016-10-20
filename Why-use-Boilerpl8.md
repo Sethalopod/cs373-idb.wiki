@@ -19,8 +19,7 @@ Cuisines:
 
 Ingredients:
 * Title - Sort by title to make it easy to find a specific ingredient on our site
-* Serving Size - 
-
+* Serving Size - Find ingredients with larger serving sizes if you're feeling like eating more at a time
 * Total Weight - Find the ingredients that won’t break your back when unloading your groceries. Or find a good replacement for dumbbells
 * Brand - Conveniently find a list of products a brand creates. If you find a brand you like you can try some of their other products or if you dislike a brand easily avoid their ingredients
 * Category - Get a better idea of where you can find this ingredient in stores. This is especially useful when making more exotic meals that have ingredients with unrecognizable or uncommon names
