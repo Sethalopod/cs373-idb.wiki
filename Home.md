@@ -9,12 +9,12 @@ Angular, Flask, and Digital Ocean
 **Anthony Gallop**,
 Front-end
 
-**Jessica Lindee**, Frontend Fairy Godmother
+**Jessica Lindee**, Frontend Fairy Godmother  
 Front-end
 
-**Seth Milligan**, Professional Spooker
+**Seth Milligan**, Professional Spooker  
 Database, Data Scraping, and API
 
-**Zachary Gilkerson**, Five Star Gerneralist
+**Zachary Gilkerson**, Five Star Gerneralist  
 Full-stack, and Dubugger
  
