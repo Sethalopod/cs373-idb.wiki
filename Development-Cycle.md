@@ -34,21 +34,29 @@ If at any point you need to use a new module, make sure to update requirement.tx
 ```Bash
 python3 -m pip freeze > requirments.txt
 ```
-At any point, if you introduce any new files, you need to notify `git` with:
+Similarly, if you introduce any new files, you need to notify `git` with:
 ```Bash
 git add yourFileName
 ```
 or if there are a bunch of files, then you can try:
 ```Bash
-git add .
+git add --all
 ```
 when you feel like you made a sizable change, make sure you commit by:
 ```Bash
 git commit -am "Your commit message here"
-```
+```Bash
 Don't forget to deactivate the virtual environment.
 ```
 deactivate
 ```
 ###Pushing to the Branch
-After you have made your change 
+After you have made your change and logged your commit messages, you can review them with:
+```Bash
+git status
+git log
+```
+For a more in-depth overview, including a visualization of your git history, try:
+```Bash
+gitk
+```
