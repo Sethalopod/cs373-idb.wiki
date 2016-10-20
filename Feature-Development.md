@@ -13,7 +13,7 @@ Since we are developing a new feature for our application, we need to create a b
 ```Bash
 git checkout -B yourBranchName
 ```
-The `-B` flag signals git to make a new branch named `yourBranchName` and check it out, which is equivalent to doing:
+The `-B` flag signals git to make a new branch named `yourBranchName` and check it out. The previous line is equivalent to doing:
 ```Bash
 git branch yourBranchName
 git checkout yourBranchName
