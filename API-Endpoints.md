@@ -1,4 +1,4 @@
-Our API is designed to be quick to setup, easy to use, and give you access to all the resources on our website. This makes it easy to programmatically find recipes, cuisines, and ingredients. Our API was documented using Apiary and will be implemented in the future.
+Our API is designed to be quick to setup, easy to use, and gives you access to all the resources on our website. This makes it easy to programmatically find recipes, cuisines, and ingredients. Our API was documented using Apiary and will be implemented in the future.
 
 ## Examples
 ### To query all cuisines offered by Boilerpl8 use:
