@@ -8,7 +8,7 @@ Angular
 Flask  
 Digital Ocean
 
-**Anthony Gallop**,  Undecided 
+**Anthony Gallop**,  Frontend Finantic 
 Front-end
 
 **Jessica Lindee**, Frontend Fairy Godmother  
