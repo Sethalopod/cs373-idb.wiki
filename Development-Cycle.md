@@ -45,9 +45,9 @@ git add --all
 when you feel like you made a sizable change, make sure you commit by:
 ```Bash
 git commit -am "Your commit message here"
-```Bash
-Don't forget to deactivate the virtual environment.
 ```
+Don't forget to deactivate the virtual environment.
+```Bash
 deactivate
 ```
 ###Pushing to the Branch
@@ -60,3 +60,8 @@ For a more in-depth overview, including a visualization of your git history, try
 ```Bash
 gitk
 ```
+Now you know what you have changed, push them to the branch by:
+```Bash
+git push origin branchName
+```
+There you go! You have successfully developed a feature in your web applcation! ;D 
