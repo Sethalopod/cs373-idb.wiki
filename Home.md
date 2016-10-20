@@ -11,7 +11,7 @@ Digital Ocean
 **Anthony Gallop**, *Music Fanatic* :musical_note:  
 Front-end
 
-**Jessica Lindee**, *Late Night Snapper*  :camera_flash:
+**Jessica Lindee**, *Late Night Snapper*  :camera_flash:  
 Front-end
 
 **Seth Milligan**, *Spook Supreme* :ghost:  
@@ -19,7 +19,7 @@ Database Systems
 Data Scraping/Collection  
 API
 
-**Zachary Gilkerson**, *Five Star Generalist*  
+**Zachary Gilkerson**, *Five Star Generalist* :star:  
 Full-stack  
 Debugger
  
