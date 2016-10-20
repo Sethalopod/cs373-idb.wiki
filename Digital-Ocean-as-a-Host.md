@@ -1,4 +1,4 @@
-## Choosing the rigth cloud service
+## Choosing a Cloud Service
 ###Obtaining credits
 If 
 ###Spinning your droplet
