@@ -17,3 +17,4 @@ SQLAlchemy is a library built for python that makes it easier to 'talk' to your 
 yUML was used to build our model of our data. It is an [online](http://yuml.me/) tool that is used to build UML diagrams. It's relatively straightforward, however the syntax can be intimidating at first. We had some prior experience using yUML but it still took a while to get used to the syntax of describing the models and their relationships. 
 
 ### Flask 
+Flask is a microframework for Python based on Werkzeug, Jinja 2 and good intentions. In this project, Flask will be used mainly for backend purposes such as accessing our database and passing it along to the main application. 
