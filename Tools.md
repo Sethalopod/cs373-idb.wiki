@@ -4,7 +4,7 @@
 We used angular for adding control to our website. [AngularJS](https://angularjs.org/) is a JavaScript framework that allows us to pull from out database and provide controls such as sorting tables to our website. We can also load html templates and display the appropriate information based on user navigation.
 
 ### Bootstrap.js
-We used bootstrap.js for most of the layout of our website. Bootstrap is an [HTML, CSS and JavaScript framework](http://getbootstrap.com/) used to streamline the creation of beautifully organized webpage with less hassle. 
+We used bootstrap.js for most of the layout of our website. Bootstrap is an [HTML, CSS and JavaScript framework](http://getbootstrap.com/) used to streamline the creation of beautifully organized webpages with less hassle. 
 
 ## Back-End  
 ### Apiary  
