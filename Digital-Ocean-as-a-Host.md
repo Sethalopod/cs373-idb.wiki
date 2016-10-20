@@ -28,7 +28,7 @@ There you go! Open up a terminal and log in by:
 ssh root@45.55.67.66
 ...enter the password
 ```
-You should receive a welcome message along with some information about the image on the server. The first you log in, you will also receive a prompt that requires you to reset the root password for security reasons.
+You should receive a welcome message along with some information about the image on the server. The first time you log in, you will also receive a prompt that requires you to reset the root password for security reasons.
 After you are done with the session, you can terminate the connection with:
 ```Bash
 exit
