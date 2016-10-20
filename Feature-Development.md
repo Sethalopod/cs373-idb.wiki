@@ -83,4 +83,8 @@ Now we got that sorted, we can merge our branch with master and pushing the merg
 git merge dev
 git push origin master
 ```
+Since this a feature branch, a short-lived pointer to a commit, we should delete it after merging to be keep our working area clean. Delete the remote branch by:
+```Bash
+git push origin --delete yourBranch
+```
 There you go! You have successfully developed a feature in your web application! :ghost:
