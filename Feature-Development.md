@@ -1,18 +1,26 @@
-###Cloning or Pulling a Branch
-If you have not cloned the repository:  
-```
-git clone https://github.com/Sethalopod/cs373-idb.git
-```
-If you have cloned the repository, you need to make sure you have the most updated branch by:
-```
-git pull origin branchName
-```
-###Contributing to the Branch
-First, go into the project folder.
+###Cloning a Repository 
+To begin, we need to clone the repository (either you have already or just freshly created):
 ```Bash
-cd path/to/cs373-idb
+git clone https://github.com/username/project.git
 ```
-Then setup your virtual environment if you haven't already. To install:
+This will create a folder with the same name as your project at your current working directory 
+Then we need to go into the project folder.
+```Bash
+cd path/to/project
+```
+###Creating a Branch
+Since we are developing a new feature for our application, we need to create a branch by:
+```Bash
+git checkout -B yourBranchName
+```
+The `-B` flag signals git to make a new branch named `yourBranchName` and check it out, which is equivalent to doing:
+```Bash
+git branch yourBranchName
+git checkout yourBranchName
+```
+You are now on your very own branch!
+###Contributing to the Branch
+Setup your virtual environment if you haven't already. To install:
 ```Bash
 virtualenv -p python3 venv
 ```
@@ -64,4 +72,5 @@ Now you know what you have changed, push them to the branch by:
 ```Bash
 git push origin branchName
 ```
+###Merging with master
 There you go! You have successfully developed a feature in your web applcation! :ghost:
