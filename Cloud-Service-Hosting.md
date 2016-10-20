@@ -20,7 +20,7 @@ For the datacenter location, the closest one would be San Francisco, but you're 
 
 Finally, give your droplet a name, preferably something related to your project. Make sure you double check everything before you click `Create` and don't forget to apply your hard-earned discount code when you create the droplet! 
 ###Learning about our droplet
-What exactly is a Droplet? you might ask. DigitalOcean calls its virtual private servers Droplets; each Droplet that you spin up is a new VPS for your personal use. In this case, we will be using the server to host our flask application.
+What exactly is a Droplet? you might ask. DigitalOcean calls its virtual private servers Droplets; each Droplet that you spin up is a new VPS for your personal use. In this case, we will be using the server to host our [Flask](http://flask.pocoo.org/docs/) application.
 ###Logging on to your Server
 After creating your droplet, you should have received an email with your credentials for root access. It should look something like this.
 ```
