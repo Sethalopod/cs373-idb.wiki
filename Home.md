@@ -3,7 +3,7 @@
 
 ## Team Spook
 Anthony Gallop - Front-end  
-Zachary Gilkerson - Full-stack, filling in where others have questions/need to rubber duck
-Jessica Lindee - Front-end(reluctantly)
-Alan Ma - Angular/Flask Conjoiner
+Zachary Gilkerson - Full-stack, filling in where others have questions/need to rubber duck  
+Jessica Lindee - Front-end(reluctantly)  
+Alan Ma - Angular/Flask Conjoiner  
 Seth Milligan - focused on the backend including building the database, data scraping, and defining the API.
