@@ -3,7 +3,7 @@ If you have not cloned the repository:
 ```
 git clone https://github.com/Sethalopod/cs373-idb.git
 ```
-If you have cloned the repository, you need to make sure you have the most updated copy by:
+If you have cloned the repository, you need to make sure you have the most updated branch by:
 ```
 git pull origin branchname
 ```
@@ -38,3 +38,4 @@ After you add new files and commit your changes, don't forget to deactivate the 
 ```
 deactivate
 ```
+###Pushing to the Branch
