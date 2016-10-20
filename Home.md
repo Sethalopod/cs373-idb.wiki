@@ -16,7 +16,7 @@ Front-end
 
 **Seth Milligan**, Professional Spooker  
 Database Systems  
-Data Scraping  
+Data Scraping/Collection 
 API
 
 **Zachary Gilkerson**, Five Star Gerneralist  
