@@ -5,10 +5,8 @@ We offer three pillars of information that you can explore: recipes, cuisines, a
 Here are the attributes we provide for each pillar, and why you might be interested in them: 
 
 Recipes:
-* Time to Make
-* *
-***
- Want a quick meal? Sort by time to easily find a recipe that fits into your schedule
+* Time to Make  
+Want a quick meal? Sort by time to easily find a recipe that fits into your schedule
 Number of servings
 Use this to gauge whether a recipe is fitting for your big gathering or just a quiet night in. 
 Calories
