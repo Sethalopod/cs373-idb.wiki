@@ -3,23 +3,23 @@
 
 ## Team Spook
 
-**Alan Ma**, Robot with Feelings  
+**Alan Ma**, *Robot with Feelings*  
 Angular  
 Flask  
 Digital Ocean
 
-**Anthony Gallop**,  Frontend Finantic 
+**Anthony Gallop**, *Music Finantic*  
 Front-end
 
-**Jessica Lindee**, Frontend Fairy Godmother  
+**Jessica Lindee**, *Late Night Snapper*  
 Front-end
 
-**Seth Milligan**, Professional Spooker  
+**Seth Milligan**, *Spook Supreme*  
 Database Systems  
 Data Scraping/Collection  
 API
 
-**Zachary Gilkerson**, Five Star Gerneralist  
+**Zachary Gilkerson**, *Five Star Generalist*  
 Full-stack  
 Dubugger
  
