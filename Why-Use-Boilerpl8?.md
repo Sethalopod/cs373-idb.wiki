@@ -1,7 +1,39 @@
-Everyone needs to eat! So why go to multiple websites to find a recipe, learn about the ingredients you’re using, and study up on cuisine? Just use our website! It aggregates all of this information to make your life easier and to help you be a more informed cook.
+Everyone needs to eat! So why go to multiple websites to find a recipe, learn about the ingredients you’re using, and study up on cuisine? Just use our website! It aggregates all of this information to make your life easier and to help you be a more informed cook. Use our website when you want to cook a nice meal or want to go beyond just finding your next dinner. 
 
-Use our website when you want to cook a nice meal or want to go beyond just finding your next dinner. With our data on recipes you can make more informed decisions about what you want to cook without having to read each recipe in depth. For instance, you can sort our recipes based on the time it takes to make them, so if you want a quick meal you can easily find a recipe that fits into your schedule. Similarly you can sort by the number of servings so you can gauge whether a recipe will be fitting for your big gathering or just a quiet night in. We also tell you the calories in each recipe to make it less of an effort to be health conscious. Sometimes life is a little too chaotic and you just need a simple recipe. Sorting by the number of steps in these recipes will help you pick the right one for your lifestyle. Lastly you can sort by name because who doesn’t love a little bit of alphabetizing? 
+We offer three pillars of information that you can explore: recipes, cuisines, and ingredients. Each has attributes and data associated with them that we display in a convenient table so that you can browse through lots of content quickly. The table is sortable by each attribute, which allows you to refine your browsing even further. 
 
-Under our cuisines section you can sort by the continent a cuisine comes from, how many recipes we have associated with that cuisine, the average ingredient count, and the average calorie count. Are you going on a trip abroad sometime soon? Sort by continent to help you explore and learn about the different cuisines you might encounter on your travels. If you’re unsure of what type of food you’re looking for, just check our recipe count for each cuisine to get an idea of how many recipes you need to sift through or how many options you have if you decide to make food of a certain cuisine. Using the average ingredient count can help you pick what cuisine to enjoy tonight. If you don’t have much on hand you can pick a cuisine that generally requires fewer ingredients, or if you’re looking to be inspired on new things to buy at the grocery store pick a cuisine with a high average ingredient count. Lastly we make it easy to determine what cuisines are right for your health concerns. You can quickly find the cuisines that have the lowest calorie count on average so you know what to eat if dieting and find the ones with the highest count so you know what to avoid. 
+Here are the attributes we provide for each pillar, and why you might be interested in them: 
 
-With the ingredients part of our website you can learn about the serving size, total weight, brand, and category of each ingredient that you’re going to put into your food. Found an ingredient in a recipe that you don’t really know about? Click on it to get more info, including the category so that you might have a better idea of where to find this ingredient in a store. This is especially useful when making more exotic meals that have ingredients with uncommon names. Sorting by categories also makes it easy to compare ingredients in the same category, so you can compare and decide what best matches your needs. For example, you may be looking for sandwich sides, but don’t want to buy anything too heavy to carry around. Sorting by category then comparing the weight for each ingredient can help you pick which ingredient you want. Similarly, you can sort by brands to see what kind of products they make and see how versatile they are as an ingredient-producer. This info may help inform your next purchase at the store or reveal that certain ingredients and products you enjoy are of a brand you didn’t expect. 
+Recipes:
+Time to Make
+Want a quick meal? Sort by time to easily find a recipe that fits into your schedule
+Number of servings
+Use this to gauge whether a recipe is fitting for your big gathering or just a quiet night in. 
+Calories
+We make it less of an effort to be health conscious by offering the caloric info of each recipe
+Number of Steps
+Sometimes life is a little too chaotic and you just need a simple recipe. Sort by the number of steps to help find the right recipe for your lifestyle.
+Name
+Who doesn’t love a little bit of alphabetizing?
+
+Cuisines:
+Continent
+Are you going on a trip abroad sometime soon? Sort by continent to help you explore and learn about the different cuisines you might encounter on your travels.
+Number of Recipes Associated with Cuisine
+If you’re unsure of what type of food you’re looking for, just check our recipe count for each cuisine to get an idea of how many recipes you need to sift through or how many options you have if you go decide to make food of a specific cuisine
+Average Ingredient Count
+If you don’t have many ingredients on hand you can pick a cuisine that generally requires fewer ingredients, or if you’re looking to be inspired on new things to buy at the grocery store pick a cuisine with a high average ingredient count
+Average Calorie Count
+We want to make it easy to determine which cuisines are best for your health concerns. You can quickly find the cuisines that have the lowest calorie count on average so you know what to eat if dieting and find the ones with the highest count so you know what to avoid. 
+
+Ingredients:
+Title
+Sort by title to make it easy to find a specific ingredient on our site
+Serving Size
+
+Total Weight
+Find the ingredients that won’t break your back when unloading your groceries. Or find a good replacement for dumbbells 
+Brand
+Conveniently find a list of products a brand creates. If you find a brand you like you can try some of their other products or if you dislike a brand easily avoid their ingredients. 
+Category
+Get a better idea of where you can find this ingredient in stores. This is especially useful when making more exotic meals that have ingredients with unrecognizable or uncommon names
