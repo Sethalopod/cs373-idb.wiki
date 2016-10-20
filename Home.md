@@ -3,18 +3,18 @@
 
 ## Team Spook
 
-**Alan Ma**, *Robot with Feelings*  
+**Alan Ma**, *Robot with Feelings* :robot:  
 Angular  
 Flask  
 Digital Ocean
 
-**Anthony Gallop**, *Music Fanatic*  
+**Anthony Gallop**, *Music Fanatic* :musical_note:  
 Front-end
 
-**Jessica Lindee**, *Late Night Snapper*  
+**Jessica Lindee**, *Late Night Snapper*  :camera_flash:
 Front-end
 
-**Seth Milligan**, *Spook Supreme*  
+**Seth Milligan**, *Spook Supreme* :ghost:  
 Database Systems  
 Data Scraping/Collection  
 API
