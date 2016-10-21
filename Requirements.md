@@ -31,7 +31,7 @@
 
 ##Listing the Technical Report Essentials
 ✅ Title section with team name and developer names  
-😧 Introduction section with the problem statement and use cases  
+✅ Introduction section with the problem statement and use cases  
 ✅ Design section describing the RESTful API  
 ✅ Tools section listing tools used  
 ✅ Hosting section detailing the process  
