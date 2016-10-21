@@ -11,7 +11,7 @@
 ✅ Technical report using [Github Wiki](https://help.github.com/articles/about-github-wikis/)  
 
 ##Listing the Application Essentials
-😟 Splash or landing page  
+✅ Splash or landing page  
 ✅ Navigation bar  
 ✅ About page  
 ✅ Pillar specific page along with the details of and link to the instances under the pillar  
@@ -22,12 +22,12 @@
 ✅ Developers  
 ✅ Developer info, including: name, photo, biography, responsibilities, number of comments, issues, and tests  
 ✅ Apiary link  
-😑 Github Issue Tracker link  
-😖 Repository link  
-😕 Wiki link  
-😧 Datasource link  
-😑 Data scraping methods  
-😕 Tools used  
+✅ Github Issue Tracker link  
+✅ Repository link  
+✅ Wiki link  
+✅ Datasource link  
+✅ Data scraping methods  
+✅ Tools used  
 
 ##Listing the Technical Report Essentials
 ✅ Title section with team name and developer names  
