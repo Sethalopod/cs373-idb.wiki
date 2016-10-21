@@ -8,7 +8,7 @@
 ✅ User interface build using [Bootstrap](http://getbootstrap.com/)  
 ✅ Mobile compatibility  
 ✅ An UML class diagram of the models using [yUML](http://yuml.me/)  
-😥 Technical report using [Github Wiki](https://help.github.com/articles/about-github-wikis/)  
+✅ Technical report using [Github Wiki](https://help.github.com/articles/about-github-wikis/)  
 
 ##Listing the Application Essentials
 😟 Splash or landing page  
