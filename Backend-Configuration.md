@@ -95,3 +95,7 @@ Enable your configuration and restart by:
 sudo a2ensite <project>.conf
 sudo service apache2 restart
 ```
+
+##Helpful Links
+Here are some other resources you might find helpful.
+[Creating a wsgi file] (http://flask.pocoo.org/docs/0.11/deploying/mod_wsgi/#creating-a-wsgi-file)
