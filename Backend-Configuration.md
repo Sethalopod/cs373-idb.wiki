@@ -18,6 +18,10 @@ Enabling the module by:
 sudo a2enmod wsgi
 ```
 ##Installing Flask
+Change to your project directory by:
+```Bash
+cd /var/www/<project>
+```
 Make sure you are within your virtual environment before you continue or activate by:
 ```Bash
 source venv/bin/activate
@@ -25,6 +29,10 @@ source venv/bin/activate
 Install Flask by:
 ```Bash
 python3 -m pip install Flask
+```
+Don't forget to update the requirements for pip.
+```Bash
+python3 -m pip freeze > requirements.txt
 ```
 
 ##Configuring mod-wsgi
