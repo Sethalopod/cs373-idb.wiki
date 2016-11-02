@@ -18,13 +18,33 @@ Enabling the module by:
 sudo a2enmod wsgi
 ```
 ##Installing Flask
-Make sure you are within your virtual environment.
+Make sure you are within your virtual environment before you continue or activate by:
 ```Bash
-
+source venv/bin/activate
 ```
-Next, install Flask by:
+Install Flask by:
 ```Bash
 python3 -m pip install Flask
+```
+We also need to make a `WSGI` file for mod_wsgi to setup our application path and enable our virtual environment for the server.
+```Bash
+sudo vim /var/www/<project>/app.wsgi 
+```
+
+##Configuring mod-wsgi
+Copy and paste the configuration into the wsgi file created in the project.
+```Python
+import sys
+import logging
+logging.basicConfig(stream=sys.stderr)
+sys.path.insert(0,"/var/www/<project>/")
+
+activate_this = '/var/www/cs373-idb/app/venv/bin/activate_this.py'
+with open(activate_this) as file_:
+    exec(file_.read(), dict(__file__=activate_this))
+
+from app.app import app as application
+application.secret_key = 'hunter2'
 ```
 
 ##Configuring Apache
@@ -36,8 +56,8 @@ Adjust the information accordingly and copy paste into the file. Don't forget to
 ```
 WSGIPythonPath /var/www/<project>/app/venv/lib/python3.5/site-packages
 <VirtualHost *:80>
-        ServerName boilerpl8.me
-        ServerAdmin root@104.236.172.106
+        ServerName yourwebsite.com
+        ServerAdmin root@ip
 
         WSGIDaemonProcess <process name> user=www-data group=www-data threads=5
         WSGIScriptAlias / /var/www/<project>/app.wsgi
@@ -57,18 +77,9 @@ WSGIPythonPath /var/www/<project>/app/venv/lib/python3.5/site-packages
 </VirtualHost>
 ```
 
-##Configuring mod-wsgi
-
-```Python
-import sys
-import logging
-logging.basicConfig(stream=sys.stderr)
-sys.path.insert(0,"/var/www/cs373-idb/")
-
-activate_this = '/var/www/cs373-idb/app/venv/bin/activate_this.py'
-with open(activate_this) as file_:
-    exec(file_.read(), dict(__file__=activate_this))
-
-from app.app import app as application
-application.secret_key = 'hunter2'
+##Starting your Server
+```Bash
+sudo a2dissite 000-default.conf
+sudo a2ensite cs373-idb.conf
+sudo service apache2 restart
 ```
