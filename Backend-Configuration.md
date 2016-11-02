@@ -26,20 +26,20 @@ Install Flask by:
 ```Bash
 python3 -m pip install Flask
 ```
-We also need to make a `WSGI` file for mod_wsgi to setup our application path and enable our virtual environment for the server.
+
+##Configuring mod-wsgi
+To setup our application path and enable our virtual environment for the server, we need a `WSGI` config file.
 ```Bash
 sudo vim /var/www/<project>/app.wsgi 
 ```
-
-##Configuring mod-wsgi
-Copy and paste the configuration into the wsgi file created in the project.
+Copy and paste the configuration.
 ```Python
 import sys
 import logging
 logging.basicConfig(stream=sys.stderr)
 sys.path.insert(0,"/var/www/<project>/")
 
-activate_this = '/var/www/cs373-idb/app/venv/bin/activate_this.py'
+activate_this = '/var/www/<project>/app/venv/bin/activate_this.py'
 with open(activate_this) as file_:
     exec(file_.read(), dict(__file__=activate_this))
 
@@ -78,8 +78,12 @@ WSGIPythonPath /var/www/<project>/app/venv/lib/python3.5/site-packages
 ```
 
 ##Starting your Server
+Disable the default configuration by:
 ```Bash
 sudo a2dissite 000-default.conf
-sudo a2ensite cs373-idb.conf
+```
+Enable your configuration and restart by:
+```Bash
+sudo a2ensite <project>.conf
 sudo service apache2 restart
 ```
