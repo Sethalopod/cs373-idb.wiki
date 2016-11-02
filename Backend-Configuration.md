@@ -1,7 +1,7 @@
 ##Installing Apache
-Now that you have your very own droplet, you need to install a web server software that will serve your website! We will be using the Apache HTTP Server, or more commonly known as **Apache**, for its widespread support in the community. There are other options such as Nginx and you can read more about it [here](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations).
+Now that you have your very own droplet, you need a way to serve content to your website! We will be using the Apache HTTP Server, or more commonly known as **Apache**, to accomplish that. There are other options such as Nginx and you can read more about it [here](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations).
 
-First lets update our packages in Linux, making sure we have the latest versions, by:
+Lets update our packages in Linux, making sure we have the latest versions, by:
 ```Bash
 sudo apt-get update
 ```
@@ -13,12 +13,62 @@ To help us host our python web application, we will be using the `mod_wsgi` Apac
 ```Bash
 sudo apt-get install libapache2-mod-wsgi-py3
 ```
-Finally enable the mod by:
+Enabling the module by:
 ```Bash
 sudo a2enmod wsgi
 ```
+##Installing Flask
+Make sure you are within your virtual environment.
+```Bash
+
+```
+Next, install Flask by:
+```Bash
+python3 -m pip install Flask
+```
+
 ##Configuring Apache
+Make the configuration file for Apache by;
+```Bash
+sudo vim /etc/apache2/sites-available/<project>.conf
+```
+Adjust the information accordingly and copy paste into the file. Don't forget to press `I` to initiated insert mode in vim.
+```
+WSGIPythonPath /var/www/<project>/app/venv/lib/python3.5/site-packages
+<VirtualHost *:80>
+        ServerName boilerpl8.me
+        ServerAdmin root@104.236.172.106
+
+        WSGIDaemonProcess <process name> user=www-data group=www-data threads=5
+        WSGIScriptAlias / /var/www/<project>/app.wsgi
+
+        <Directory /var/www/<project>/app/>
+            Order allow,deny
+            Allow from all
+        </Directory>
+        Alias /static /var/www/<project>/app/static
+        <Directory /var/www/<project>/app/static/>
+            Order allow,deny
+            Allow from all
+        </Directory>
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        LogLevel warn
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+```
 
 ##Configuring mod-wsgi
 
-##Installing Flask
+```Python
+import sys
+import logging
+logging.basicConfig(stream=sys.stderr)
+sys.path.insert(0,"/var/www/cs373-idb/")
+
+activate_this = '/var/www/cs373-idb/app/venv/bin/activate_this.py'
+with open(activate_this) as file_:
+    exec(file_.read(), dict(__file__=activate_this))
+
+from app.app import app as application
+application.secret_key = 'hunter2'
+```
