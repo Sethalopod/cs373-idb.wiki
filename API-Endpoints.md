@@ -109,7 +109,8 @@ Sample Response:
 200
 HEADERS  
 Content-Type:application/json  
-BODY  
+BODY    
+
 ```
 {
     "ingredients": [
@@ -143,7 +144,7 @@ GET http://boilerpl8.me/api/ingredients/ingredient_id
 Sample Response:  
 200  
 HEADERS  
-Content-Type:application/json  
+Content-Type:application/json    
 BODY  
 ```
 {
