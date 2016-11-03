@@ -1,0 +1,6 @@
+# Database Config
+
+We followed [this](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04) guide to setup Postgres on our digital ocean droplet. We had to create a new user that could access our database.
+
+## Database models
+We used our models to build our database. We have tables for each of our pillars and added another table for the relationship between recipes and ingredients. So in total, we have tables for Recipe, Ingredient, IngredientInfo, Cuisine. By adding the IngredientInfo table, we remove the many to many relationship between Recipes and Ingredients. It also solves the problem we encountered by using two different APIs. We used one API to query for cuisines and recipes, and used another to query for the ingredients since we couldn't find a single API with all of that data. Thus, we tried to match the ingredients to the recipes ourselves which proved more difficult than we thought. Since we couldn't find matches for every ingredient we used the IngredientInfo table to store the specific details of the ingredient including the name and the preparation information. This allows us to still have the information needed to prepare the recipe regardless of whether we could match the ingredient to one in our database. 
