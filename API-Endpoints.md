@@ -3,7 +3,7 @@ Our API is designed to be quick to setup, easy to use, and gives you access to a
 ## Examples
 ### To query all cuisines offered by Boilerpl8 use:
 
-GET http://api.boilerpl8.me/cuisines
+GET http://boilerpl8.me/api/cuisines
 
 Sample Response:  
 200  
@@ -11,31 +11,28 @@ HEADERS
 Content-Type:application/json  
 BODY  
 ```
-[
-    {
-        "numCuisines": 4,
-        "cuisines": [
-            {
-                "id": "1",
-                "title": "American"
-            }, {
-                "id": "2",
-                "title": "Mexican"
-            }, {
-                "id": "3",
-                "title": "Chinese"
-            }, {
-                "id": "4",
-                "title": "Indian"
-            }
-        ]
-    }
-]
+{
+    "cuisines": [
+        {
+            "title": "American",
+            "numberOfRecipes": 1,
+            "averageNumberOfIngredientsPerRecipe": 5,
+            "continent": "North America",
+            "averageCalories": 300
+        }, {
+            "title": "Chinese",
+            "numberOfRecipes": 3,
+            "averageNumberOfIngredientsPerRecipe": 6,
+            "continent": "Asia",
+            "averageCalories": 270
+        }
+    ]
+}
 ```
 
 ### To get specific information about a single cuisine use:
 
-GET http://api.boilerpl8.me/cuisine/cuisine_id
+GET http://boilerpl8.me/api/cuisines/cuisine_id
 
 Sample Response:  
 200  
@@ -43,21 +40,47 @@ HEADERS
 Content-Type:application/json  
 BODY  
 ```
-[
-    {
-        "title": "American",
-        "numberOfRecipes": 1,
-        "averageNumberOfIngredientsPerRecipe": 3,
-        "continent": "North America",
-        "averageCalories": 300
-    }
-]
+{
+    "title": "American",
+    "numberOfRecipes": 1,
+    "averageNumberOfIngredientsPerRecipe": 3,
+    "continent": "North America",
+    "averageCalories": 300
+}
 ```
+### To get information about all recipes use:
 
+GET http://boilerpl8.me/api/recipes
 
+Sample Response:
+200
+HEADERS  
+Content-Type:application/json  
+BODY  
+```
+       {
+        "recipes": [
+            {
+                "title": "GrilledCheese",
+                "readyInMinutes": 10,
+                "servings": 2,
+                "calories": 300,
+                "steps": "Heat pan on medium heat. Put cheese between two slices of bread. Cook both sides of the sandwich."
+            }, 
+            {
+                "title": "Pasta",
+                "readyInMinutes": 14,
+                "servings": 2,
+                "calories": 250,
+                "steps": "Boil water. Put pasta in the boiling water for 14 minutes. Strain and enjoy!"
+            }
+        ]
+    }
+
+```
 ### To get all the information about a specific recipe use:
 
-GET http://api.boilerpl8.me/recipes/recipe_id  
+GET http://boilerpl8.me/api/recipes/recipe_id  
 
 
 Sample Response:  
@@ -66,20 +89,54 @@ HEADERS
 Content-Type:application/json  
 BODY  
 ```
-[
+{
+    "title": "GrilledCheese",
+    "readyInMinutes": 10,
+    "servings": 2,
+    "calories": 300,
+    "steps": "Heat pan on medium heat. Put cheese between two slices of bread. Cook both sides of the sandwich."
+}
+       
+```
+
+### To get information about all ingredients:
+
+GET http://boilerpl8.me/api/ingredients
+
+Sample Response:
+200
+HEADERS  
+Content-Type:application/json  
+BODY  
+```
     {
-        "title": "GrilledCheese",
-        "readyInMinutes": 10,
-        "servings": 2,
-        "calories": 300,
-        "steps": "Heat pan on medium heat. Put cheese between two slices of bread. Cook both sides of the sandwich."
+      "ingredients": [
+            {
+              "brand": "Bread Inc", 
+              "category": "Bread", 
+              "id": 1, 
+              "imageURL": "https://static.pexels.com/photos/5802/bread-food-cooking.jpg", 
+              "serving_size": "1 slice", 
+              "title": "Bread", 
+              "total_weight": "3 oz"
+            }, 
+            {
+              "brand": "Orange Inc", 
+              "category": "Citrus", 
+              "id": 45, 
+              "imageURL": "https://static.pexels.com/photos/67867/orange-falling-water-splash-67867.jpeg", 
+              "serving_size": "1 orange", 
+              "title": "Orange", 
+              "total_weight": "10 oz"
+            }
+        ]
     }
-]        
+
 ```
 
 ### To get information about a specific ingredient:  
 
-GET http://api.boilerpl8.me/ingredient/ingredient_id
+GET http://boilerpl8.me/api/ingredients/ingredient_id
 
 Sample Response:  
 200  
@@ -87,40 +144,14 @@ HEADERS
 Content-Type:application/json  
 BODY  
 ```
-[
-    {
-        "title": "Bread",
-        "serving_size": "2 slices",
-        "total_weight": "1 lb",
-        "brand": "Nature's Own",
-        "category": "bread"
-    }
-] 
-```
+{
+      "brand": "Bread Inc", 
+      "category": "Bread", 
+      "id": 1, 
+      "imageURL": "https://static.pexels.com/photos/5802/bread-food-cooking.jpg", 
+      "serving_size": "1 slice", 
+      "title": "Bread", 
+      "total_weight": "3 oz"
+}
 
-### To get all the recipes that belong to a cuisine use:   
-
-GET http://api.boilerpl8.me/cuisinesRecipes/cuisine_id   
-
-
-Sample Response:    
-200  
-HEADERS     
-Content-Type:application/json  
-BODY  
-```
-[
-    {
-        "numRecipes": 2,
-        "recipes": [
-            {
-                "id": "1",
-                "title": "Grilled Cheese"
-            }, {
-                "id": "2",
-                "title": "Tomato Soup"
-            }
-        ]
-    }
-]
 ```
