@@ -13,6 +13,7 @@ Front-end
 
 :camera_flash: **Jessica Lindee**, *Late Night Snapper*  :camera_flash:  
 Front-end
+API
 
 :ghost: **Seth Milligan**, *Spook Supreme* :ghost:  
 Database Systems  
