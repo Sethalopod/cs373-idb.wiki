@@ -58,24 +58,26 @@ HEADERS
 Content-Type:application/json  
 BODY  
 ```
-       {
-        "recipes": [
-            {
-                "title": "GrilledCheese",
-                "readyInMinutes": 10,
-                "servings": 2,
-                "calories": 300,
-                "steps": "Heat pan on medium heat. Put cheese between two slices of bread. Cook both sides of the sandwich."
-            }, 
-            {
-                "title": "Pasta",
-                "readyInMinutes": 14,
-                "servings": 2,
-                "calories": 250,
-                "steps": "Boil water. Put pasta in the boiling water for 14 minutes. Strain and enjoy!"
-            }
-        ]
-    }
+{
+    "recipes": [
+        {
+            "title": "GrilledCheese",
+            "readyInMinutes": 10,
+            "servings": 2,
+            "calories": 300,
+            "steps": "Heat pan on medium heat. Put cheese between two slices 
+             of bread. Cook both sides of the sandwich."
+        }, 
+        {
+            "title": "Pasta",
+            "readyInMinutes": 14,
+            "servings": 2,
+            "calories": 250,
+            "steps": "Boil water. Put pasta in the boiling water for 
+             14 minutes. Strain and enjoy!"
+        }
+    ]
+}
 
 ```
 ### To get all the information about a specific recipe use:
@@ -109,28 +111,28 @@ HEADERS
 Content-Type:application/json  
 BODY  
 ```
-    {
-      "ingredients": [
-            {
-              "brand": "Bread Inc", 
-              "category": "Bread", 
-              "id": 1, 
-              "imageURL": "https://static.pexels.com/photos/5802/bread-food-cooking.jpg", 
-              "serving_size": "1 slice", 
-              "title": "Bread", 
-              "total_weight": "3 oz"
-            }, 
-            {
-              "brand": "Orange Inc", 
-              "category": "Citrus", 
-              "id": 45, 
-              "imageURL": "https://static.pexels.com/photos/67867/orange-falling-water-splash-67867.jpeg", 
-              "serving_size": "1 orange", 
-              "title": "Orange", 
-              "total_weight": "10 oz"
-            }
-        ]
-    }
+{
+    "ingredients": [
+        {
+            "brand": "Bread Inc", 
+            "category": "Bread", 
+            "id": 1, 
+            "imageURL": "https://static.pexels.com/photos/5802/bread-food-cooking.jpg", 
+            "serving_size": "1 slice", 
+            "title": "Bread", 
+            "total_weight": "3 oz"
+        }, 
+        {
+            "brand": "Orange Inc", 
+            "category": "Citrus", 
+            "id": 45, 
+            "imageURL": "https://static.pexels.com/photos/67867/orange-falling-water-splash-67867.jpeg", 
+            "serving_size": "1 orange", 
+            "title": "Orange", 
+            "total_weight": "10 oz"
+        }
+    ]
+}
 
 ```
 
