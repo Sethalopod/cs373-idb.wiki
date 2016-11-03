@@ -53,7 +53,7 @@ BODY
 GET http://boilerpl8.me/api/recipes
 
 Sample Response:
-200
+200  
 HEADERS  
 Content-Type:application/json  
 BODY  
@@ -106,7 +106,7 @@ BODY
 GET http://boilerpl8.me/api/ingredients
 
 Sample Response:
-200
+200  
 HEADERS  
 Content-Type:application/json  
 BODY    
