@@ -1,7 +1,8 @@
 The following are the user stories that we proposed for this project:
 
 _"As a user, I want to use your website on the go, including in the kitchen."_  
-**Estimation**: 2           **Actual**:  
+**Estimation**: 2   
+**Actual**:  
 **How achieved**: made the website mobile compatible       
 
 _"As a curious person, I want to be able to run your unit tests."_  
