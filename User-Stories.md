@@ -1,6 +1,6 @@
 The following are the user stories that we proposed for this project:
 
-###"As a user, I want to use your website on the go, including in the kitchen."  
+_"As a user, I want to use your website on the go, including in the kitchen."_  
 **Estimation**: 2  
 **How achieved**: made the website mobile compatible       
 
