@@ -2,7 +2,7 @@ The following are the user stories that we proposed for this project. Many of th
 
 _"As a user, I want to use your website on the go, including in the kitchen."_  
 Estimation: 2  
-Actual:  2
+Actual: 2  
 This story motivated us to make the website mobile compatible. People live on the go, so we wanted our website to be able to keep up with the modern lifestyle. With mobile support users can start planning their meals or researching their food no matter where they are.  
 
 _"As a curious person, I want to be able to run your unit tests."_  
