@@ -12,3 +12,6 @@ It’s good to have a layout in mind for your website before jumping into actual
 
 ##Templating is Key
 It’s worth it to learn Angular and templating instead of hard coding in values to your website, even if you only need static pages. Initially we hard coded everything in, which made it really tedious to try to edit the formatting and content of our website. The html files got really unruly and long, which made it difficult to edit and perfect. After adding in templates the code looked a lot simpler and was less of a headache to work with.
+
+##Read Specifications Properly  
+We were given lengthy specifications for this project. We consistently did well on the grading scheme however we also consistently were marked off for small attributes that we either read and neglected or that we straight up did not see on the page. We have tried to correct this more on the the final project by routinely going over the project page every night and listing what we still need to do on our slack. Typically these were broken up under each person so that people knew what to work on the next day.
