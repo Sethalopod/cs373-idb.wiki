@@ -37,6 +37,7 @@ To achieve this story we built the about page on our website. Getting it up and 
 
 _"As a user, I want to quickly find recipes and be able to sort them."_  
 Estimation: 2  
+Actual: 2  
 This user wants a search function, so we gave it to them double whammy style! We included a site-wide search on the splash page so that users can find a variety of content quickly. In addition to this we added search bars for each pillar so that users can get a larger list of results if they know what category they want to serch in (recipes, cuisines, and ingredients). We also added sorting to the tables so that users can easily sift through our content. A nice feature of our sort is that it sorts all of the entries in a category, not just the entries listed on the active page.   
 
 _"As a user, I want to see detailed instructions about the recipe including time to completion."_  
