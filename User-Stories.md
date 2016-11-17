@@ -8,7 +8,7 @@ This story motivated us to make the website mobile compatible. People live on th
 _"As a curious person, I want to be able to run your unit tests."_  
 Estimation: 3  
 Actual: 3  
-This user story was very straightforward. We needed to create unit tests and make them runnable on our webiste. As a result we added a button at the bottom of out about page to allow anyone to run the tests.  
+This user story was very straightforward. We needed to create unit tests and make them runnable on our webiste. As a result we added a button at the bottom of our about page to allow anyone to run the tests.  
 
 _"As a developer, I want to use your resources in my own website."_  
 Estimation: 3  
