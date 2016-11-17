@@ -13,7 +13,7 @@ This user story was very straightforward. We needed to create unit tests and mak
 _"As a developer, I want to use your resources in my own website."_  
 Estimation: 3  
 Actual: 3  
-Our code is accessible in a public code repo through GitHub (hint - you're on it right now!), which satisfies this user story. We link to our repo from the website so any curious minds can explore the code we wrote. 
+Our code is accessible in a public code repo through GitHub (hint - you're on it right now!), which satisfies this user story. We link to our repo from the website so any curious minds can explore our code. 
 
 _"As a user, I want to see pictures of the finished recipes."_  
 Estimation: 1/2  
@@ -23,17 +23,17 @@ To complete this story we incorporated the images from our source APIs into our 
 _"As a user, I want to be able to learn more about ingredients in a recipe."_  
 Estimation: 5  
 Actual: 5  
-This story involved linking our pillars together, which involved tweaking our database and creating a new model. After doing this we were able to find the ingredients in a recipe through simply querying our database. Once this was in place we added a list of ingredients to the recipe detail page. The ingredients listed on the page then linked to detailed information about each ingredient so that users can find extra info on what they're putting in their meal.  
+This story needed our pillars to link to each other, which caused us to tweak our database. After doing this we were able to find the ingredients in a recipe through simple queries. We added a list of ingredients to the recipe detail page to satisfy this story. The ingredients listed on the page link to detailed information about each ingredient so that users can find extra info on what they're putting in their meal.  
 
 _"As a user, I want to see the specific amount of each ingredient I need for a recipe."_  
 Estimation: 1  
-Actual: 2  
+Actual: 1  
 After adding the list of ingredients to each recipe page we had the framework to achieve this story, so it didn't require too much time. We just needed to add the quantity of each ingredient to the list.
 
 _"As a user, I want to learn about the website."_  
 Estimation: 3  
 Actual: 3  
-To achieve this story we built the about page on our website. Getting it up and running (and beautiful) took some time, but the end result was worth it. The stats for issues and commits are pulled from GitHub's API, so we don't ever have to worry about updating them (yay saving time). We include links to the resources and tools we used as well as our code repo so that users can see all pieces that we fit together to create the website.  
+To achieve this story we built the about page on our website. Getting it up and running (and beautiful) took some time, but the end result was worth it. The stats for issues and commits are pulled from GitHub's API, so we don't ever have to worry about updating them (yay saving time). We include links to the resources and tools we used as well as our code repo so that users can see all the pieces that we fit together to create the website.  
 
 _"As a user, I want to quickly find recipes and be able to sort them."_  
 Estimation: 2  
@@ -48,7 +48,7 @@ This was achieved by creating a recipe detail page that gives extra information 
 _"As a user, I want to see a variety of recipes and cuisines."_  
 Estimation: 8  
 Actual: 10  
-This story represents the core purporse of our website, so it took the longest time to implement. We had to scrape our source APIs to get the data then built a database to store everything. At the same time we designed and coded up the front end.  
+This story communicates the core purporse of our website, so it took the longest time to implement. We scraped our source APIs to get the data for our website, built a database to store this data, then served the info to users with a well designed front end.  
 
 _"As a user, I want to be able to search the database from the splash page."_  
 Estimation: 2  
