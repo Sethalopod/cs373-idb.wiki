@@ -22,21 +22,20 @@ After adding the list of ingredients to each recipe page we had the framework to
 
 _"As a user, I want to learn about the website."_  
 **Estimation**: 3  
-
-**How achieved**: created the about page, linking to various sources and listing important info  
+To achieve this story we built the about page on our website. Getting it up and running (and beautiful) took some time, but the end result was worth it. The stats for issues and commits are pulled from GitHub's API, so we don't ever have to worry about updating them (yay saving time). We include links to the resources and tools we used as well as our code repo so that users can see all pieces that we fit together to create the website.  
 
 _"As a user, I want to quickly find recipes and be able to sort them."_  
 **Estimation**: 2  
-**How achieved**: added sorting to the results. added search to each pillar's page    
+This user wants a search function, so we gave it to them double whammy style! We included a site-wide search on the splash page so that users can find a variety of content quickly. In addition to this we added search bars for each pillar so that users can get a larger list of results if they know what category they want to serch in (recipes, cuisines, and ingredients). We also added sorting to the tables so that users can easily sift through our content. A nice feature of our sort is that it sorts all of the entries in a category, not just the entries listed on the active page.   
 
 _"As a user, I want to see detailed instructions about the recipe including time to completion."_  
 **Estimation**: 2  
-**How achieved**: populated our recipe detail pages with info from the source API.  
+This was achieved by creating a recipe detail page that gives extra information about a specific recipe. We populated those pages with info from our source APIs.  
 
 _"As a user, I want to see a variety of recipes and cuisines."_  
 **Estimation**: 8  
-**How achieved**: scraped APIs with information about recipes, cuisines, and ingredients. built a database out of this info that we use to populate our web pages  
+This story represents the core purporse of our website, so it took the longest time to implement. We had to scrape our source APIs to get the data then built a database to store everything. At the same time we designed and coded up the front end.  
 
 _"As a user, I want to be able to search the database from the splash page."_  
 **Estimation**: 2  
-**How achieved**: implemented a search for the entire database and added it to the splash page
+For this we implemented the site-wide search that we have on our splash page. 
