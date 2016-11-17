@@ -1,4 +1,4 @@
-##Reflecting our Mistakes
+##Reflecting on Our Mistakes
 There were a couple of lessons we learned throughout the course of the project. 
 
 ##Managing Our Time
