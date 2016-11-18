@@ -8,7 +8,7 @@ GET http://boilerpl8.me/api/search?query=&limit=
 Sample Response:  
 200  
 HEADERS  
-Content-Type:application/json
+Content-Type:application/json  
 BODY  
 ```
 {
