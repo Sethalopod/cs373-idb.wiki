@@ -1,6 +1,52 @@
 Our API is designed to be quick to setup, easy to use, and gives you access to all the resources on our website. This makes it easy to programmatically find recipes, cuisines, and ingredients. Our API was documented using Apiary and will be implemented in the future.
 
 ## Examples
+### To search through all content we offer use:
+
+GET http://boilerpl8.me/api/search?query=&limit=
+
+Sample Response:  
+200  
+HEADERS  
+Content-Type:application/json
+BODY  
+```
+{
+  "results": [
+    {
+      "image": "http://cdn.foodfacts.com/images/products/",
+      "link": "/ingredients/129056",
+      "title": "Aloha Vinegar, Apple Cider",
+      "type": "Ingredient"
+    },
+    {
+      "image": "https://spoonacular.com/recipeImages/turkey-apple-swedish-meatballs-286238.jpeg",
+      "link": "/recipes/282",
+      "title": "Turkey-Apple Swedish Meatballs",
+      "type": "Recipe"
+    },
+    {
+      "image": "https://spoonacular.com/recipeImages/spanish-pork-with-apple-citrus-salsa-82349.jpg",
+      "link": "/recipes/1561",
+      "title": "Spanish Pork with Apple-Citrus Salsa",
+      "type": "Recipe"
+    },
+    {
+      "image": "https://spoonacular.com/recipeImages/spanish-pork-with-apple-citrus-salsa-708221.jpg",
+      "link": "/recipes/1562",
+      "title": "Spanish Pork with Apple-Citrus Salsa",
+      "type": "Recipe"
+    },
+    {
+      "image": "https://spoonacular.com/recipeImages/Curry-Turkey-Salad-with-Apples---Celery-539204.jpg",
+      "link": "/recipes/1310",
+      "title": "Curry Turkey Salad with Apples & Celery",
+      "type": "Recipe"
+    }
+  ]
+}
+```
+
 ### To query all cuisines offered by Boilerpl8 use:
 
 GET http://boilerpl8.me/api/cuisines
