@@ -243,7 +243,7 @@ BODY
 }
 ```
 
-### Get information for a recipe, including a list of ingredients and type of cuisine
+### To get information for a recipe, including a list of ingredients and type of cuisine:
 
 
 GET http://boilerpl8.me/api/recipes/recipe_id/ingredients/
@@ -290,7 +290,7 @@ BODY
 }
 ```
 
-### To get a recipe with ingredient info and cuisine collection
+### To get a recipe with ingredient info and cuisine collection:
 
 GET http://boilerpl8.me/api/recipes/recipe_id/ingredients/
 
@@ -353,7 +353,7 @@ BODY
   }
 ```
 
-### To find out what recipes an ingredient is in
+### To find out what recipes an ingredient is in:
 
 GET http://boilerpl8.me/api/recipes/recipe_id/ingredients/
 
