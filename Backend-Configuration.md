@@ -17,7 +17,7 @@ Enabling the module by:
 ```Bash
 sudo a2enmod wsgi
 ```
-##Installing Flask
+## Installing Flask
 Change to your project directory by:
 ```Bash
 cd /var/www/<project>
@@ -35,7 +35,7 @@ Don't forget to update the requirements for pip.
 python3 -m pip freeze > requirements.txt
 ```
 
-##Configuring mod-wsgi
+## Configuring mod-wsgi
 To setup our application path and enable our virtual environment for the server, we need a `WSGI` config file.
 ```Bash
 sudo vim /var/www/<project>/app.wsgi 
@@ -55,7 +55,7 @@ from app.app import app as application
 application.secret_key = 'hunter2'
 ```
 
-##Configuring Apache
+## Configuring Apache
 Make the configuration file for Apache by;
 ```Bash
 sudo vim /etc/apache2/sites-available/<project>.conf
@@ -85,7 +85,7 @@ WSGIPythonPath /var/www/<project>/app/venv/lib/python3.5/site-packages
 </VirtualHost>
 ```
 
-##Starting your Server
+## Starting your Server
 Disable the default configuration by:
 ```Bash
 sudo a2dissite 000-default.conf
@@ -96,7 +96,7 @@ sudo a2ensite <project>.conf
 sudo service apache2 restart
 ```
 
-##Helpful Links
+## Helpful Links
 Here are some other resources you might find helpful.
 
 [Creating a wsgi file] (http://flask.pocoo.org/docs/0.11/deploying/mod_wsgi/#creating-a-wsgi-file)
