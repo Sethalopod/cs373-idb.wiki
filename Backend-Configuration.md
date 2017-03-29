@@ -1,4 +1,4 @@
-##Installing Apache
+## Installing Apache
 Now that you have your very own droplet, you need a way to serve content to your website! We will be using the Apache HTTP Server, or more commonly known as **Apache**, to accomplish that. There are other options such as Nginx and you can read more about it [here](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations).
 
 Lets update our packages in Linux, making sure we have the latest versions, by:
