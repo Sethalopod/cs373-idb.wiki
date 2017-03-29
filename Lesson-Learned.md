@@ -1,20 +1,20 @@
-##Reflecting on Our Mistakes
+## Reflecting on Our Mistakes
 There were a couple of lessons we learned throughout the course of the project. 
 
-##Managing Our Time
+## Managing Our Time
 Our time management skills for the first phase were a bit lacking. Firstly, we should have started the project earlier. While we were able to get everything finished and up to our standards, we were in a bit of a hectic rush towards the end. For the next phases we need to read the specifications earlier and identify the major milestones and start dividing the work. It was hard to get the entire team to meet at once, so we had to split up the work about halfway through the project and have each person or pair of people focus on a specific aspect. Originally, we wanted to all meet together so we could steer the project together. It is important to do that initially so that everyone is on the same page. However, after we decide the overall course of the project we need to split the project into separate domains and assign each aspect to a group member. By doing this it makes it easier for every group member to be productive on their own and not have to wait for the next group meeting. Then, if needed we should use slack to clarify any potential issues.
 
-##Caching or Not
+## Caching or Not
 Caching isn’t exactly your friend when it comes to website design. We ran into an issue where we would change the format of our website then try to view it locally, but our browsers were just too good and ended up caching the pages. This lead to a lot of confusion because we made very obvious changes to the html files, but didn’t see any results. It also made testing the formatting much more of a hassle because we ended up needing to open up a new private window to get an un-cached version every time we wanted to test things out in Firefox. In Chrome you can do a hard refresh using ctrl + F5, but some of our frontend devs were unable to use Chrome due to an unrelated issue on the lab machines (it’s related to a login keyring. If anyone has had this issue and solved it please let us know how we can fix this).
 
-##Build with a Vision
+## Build with a Vision
 It’s good to have a layout in mind for your website before jumping into actually writing up the html/bootstrap/css. It would have been good if we’d all sat down to discuss the direction we wanted to go with the website, but due to time constraints we were unable to do this. We were also limited with how fancy we could make the site due to a lack of experience and a lack of time, but we're hoping to mold the website during the remaining phases of the project into something really gorgeous. Right now we’ve just laid the foundations.
 
-##Templating is Key
+## Templating is Key
 It’s worth it to learn Angular and templating instead of hard coding in values to your website, even if you only need static pages. Initially we hard coded everything in, which made it really tedious to try to edit the formatting and content of our website. The html files got really unruly and long, which made it difficult to edit and perfect. After adding in templates the code looked a lot simpler and was less of a headache to work with.
 
-##Read Specifications Properly  
+## Read Specifications Properly  
 We were given lengthy specifications for this project. We consistently did well on the grading scheme however we also consistently were marked off for small attributes that we either read and neglected or that we straight up did not see on the page. We have tried to correct this more on the the final project by routinely going over the project page every night and listing what we still need to do on our slack. Typically these were broken up under each person so that people knew what to work on the next day.
 
-##Teamwork Makes the Dream Work
+## Teamwork Makes the Dream Work
 Overall we survived without anyone hating anyone else and in fact it seems that we have become rather close-knit. Roles were split pretty fast with everyone settling into a position early on in the first phase of the project. We decided on a topic and had an overarching design as well during our first meeting. Even though we all had our own things this semester that pulled people from meeting at certain times when push came to shove we made sure the website was presentable when the due date came. In addition anytime someone wanted to change something on the page or how the back-end logic functioned it was never met with harsh words but instead was considered and refined either in person or on slack. Many of these ideas have made it to the website as of now making it feel like we have actually stayed agile throughout this project since sometimes it took less than a few hours to go from complaint or idea to a solution/execution of said idea.
