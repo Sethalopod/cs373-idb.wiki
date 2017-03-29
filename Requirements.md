@@ -1,4 +1,4 @@
-##Listing the Service Essentials
+## Listing the Service Essentials
 ✅ Three pillars, each with five attributes  
 ✅ Plentiful and rich data source with a RESTful API  
 ✅ RESTful API for our service using [Apiary](https://apiary.io/)  
@@ -10,14 +10,14 @@
 ✅ An UML class diagram of the models using [yUML](http://yuml.me/)  
 ✅ Technical report using [Github Wiki](https://help.github.com/articles/about-github-wikis/)  
 
-##Listing the Application Essentials
+## Listing the Application Essentials
 ✅ Splash or landing page  
 ✅ Navigation bar  
 ✅ About page  
 ✅ Pillar specific page along with the details of and link to the instances under the pillar  
 ✅ Sortable items both ascending and descending  
 
-##Listing the About Page Essentials
+## Listing the About Page Essentials
 ✅ Team name   
 ✅ Developers  
 ✅ Developer info, including: name, photo, biography, responsibilities, number of comments, issues, and tests  
@@ -29,7 +29,7 @@
 ✅ Data scraping methods  
 ✅ Tools used  
 
-##Listing the Technical Report Essentials
+## Listing the Technical Report Essentials
 ✅ Title section with team name and developer names  
 ✅ Introduction section with the problem statement and use cases  
 ✅ Design section describing the RESTful API  
